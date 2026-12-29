@@ -17,7 +17,7 @@ jobs:
         run: |
           rm -rf build_src
           mkdir -p build_src
-          ZIP_FILE="v2_0_tg_ios_sim.zip"
+          ZIP_FILE="v2_0_1_tg_ios_sim.zip"
           if [ ! -f "$ZIP_FILE" ]; then
             ZIP_FILE=$(ls -1 *.zip | head -n 1)
           fi
